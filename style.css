@@ -622,3 +622,12 @@ h2 {
     padding: 28px 22px;
   }
 }
+
+.reserve-instagram,
+.button-instagram {
+  background: linear-gradient(180deg, #d946ef, #7e22ce);
+}
+
+.button-instagram {
+  color: #fff;
+}
