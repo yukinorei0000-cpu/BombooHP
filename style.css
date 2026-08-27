@@ -395,7 +395,8 @@ h2 {
 
 .price-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: minmax(0, 640px);
+  justify-content: center;
   gap: 22px;
   margin-top: 36px;
 }
